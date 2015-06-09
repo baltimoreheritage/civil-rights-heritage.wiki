@@ -3,7 +3,8 @@
 Baltimore’s Civil Rights Heritage: Looking for Landmarks from the Movement is an ongoing project to research and document the historic context for the long Civil Rights movement for African Americans in Baltimore. This project was started in late 2014 and should be complete by early 2016.
 
 #Resources
-* Historiography of Baltimore's African-American and Civil Rights History (Draft - May 2015)
+* [Project Background](https://github.com/baltimoreheritage/baltimore-civil-rights-heritage/wiki/Project-Background) - including example Historic Contexts and resources from the NHL program
+* [Project Historiography](https://github.com/baltimoreheritage/baltimore-civil-rights-heritage/wiki/Project-Historiography) - this working draft includes a historiography of scholarly writing, public history and preservation efforts related to Baltimore's African-American and Civil Rights history
 * Bibliography in [Civil Rights Baltimore Zotero Group](https://www.zotero.org/groups/civil_rights_history_baltimore)
 * [Baltimore Civil Rights History Timeline](http://cdn.knightlab.com/libs/timeline/latest/embed/index.html?source=1t75HcQTpt42j5mOdeFxmGccL3CxWTsAcTMtLy1MNZfQ&font=Arvo-PTSans&maptype=toner&lang=en&height=650)
 
