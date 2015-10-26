@@ -1,3 +1,5 @@
+Note: We are no longer using the wiki to share information about this project. For current information, please refer to the repository [read me](https://github.com/baltimoreheritage/baltimore-civil-rights-heritage/blob/master/README.md) or the published [About page](http://baltimoreheritage.github.io/baltimore-civil-rights-heritage/about). The information below is **out-of-date**.
+
 #About the Project
 
 Baltimore’s Civil Rights Heritage: Looking for Landmarks from the Movement is an ongoing project to research and document the historic context for the long Civil Rights movement for African Americans in Baltimore. This project was started in late 2014 and should be complete by early 2016.
