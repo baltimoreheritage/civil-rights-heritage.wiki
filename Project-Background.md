@@ -1,3 +1,5 @@
+**Note:** We are no longer using the wiki to share information about this project. For current information, please refer to the repository [read me](https://github.com/baltimoreheritage/baltimore-civil-rights-heritage/blob/master/README.md) or the published [About page](http://baltimoreheritage.github.io/baltimore-civil-rights-heritage/about). **The information below is out-of-date**.
+
 This project is based around the established framework of interpretation and documentation established by the National Register and National Historic Landmarks programs and, as appropriate, it is modeled on a series of National Register Multiple Property Documentation Forms in other communities. These examples provide important background context for the project.
 
 #Related Contexts/Guidelines
