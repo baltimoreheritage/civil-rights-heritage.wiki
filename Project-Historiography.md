@@ -1,4 +1,4 @@
-Note: We are no longer using the wiki to share information about this project. For current information, please refer to the repository [read me](https://github.com/baltimoreheritage/baltimore-civil-rights-heritage/blob/master/README.md) or the published [About page](http://baltimoreheritage.github.io/baltimore-civil-rights-heritage/about). This historiography has been [published on the main project website](http://baltimoreheritage.github.io/baltimore-civil-rights-heritage/historiography/). **The information below is out-of-date**.
+**Note:** We are no longer using the wiki to share information about this project. For current information, please refer to the repository [read me](https://github.com/baltimoreheritage/baltimore-civil-rights-heritage/blob/master/README.md) or the published [About page](http://baltimoreheritage.github.io/baltimore-civil-rights-heritage/about). This historiography has been [published on the main project website](http://baltimoreheritage.github.io/baltimore-civil-rights-heritage/historiography/). **The information below is out-of-date**.
 
 # Historiography of Baltimore’s Civil Rights Movement
 
